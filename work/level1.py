@@ -186,6 +186,6 @@ clean = clean.drop(columns="dedup_key").sort_values("member_id")
 print(f"\nQ7 標準化與去重後會員數：{len(clean)}")
 print(f"Q8 臺北市會員數：{(clean['city'] == '臺北市').sum()}")
 
-clean.to_csv("members_clean.csv", index=False, encoding="utf-8-sig")
+clean.to_csv("work/members_clean.csv", index=False, encoding="utf-8-sig")
 
 print(clean["city"].value_counts())
